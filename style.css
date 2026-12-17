@@ -11,12 +11,16 @@ body{
     min-height: 100vh;
 }
 
-.glep {
-  grid-row: 2; 
+.glep{
+    grid-row: 2; 
 }
 
-.flep {
-  grid-row: 3; 
-  align-self: start; 
-  margin-top: 24px; 
+.flep{
+    grid-row: 3; 
+    align-self: start; 
+    margin-top: 24px; 
+}
+
+#bo{
+    cursor: grab;
 }
